@@ -1,0 +1,5 @@
+{
+  "name": "Italian Vocabulary Quiz",
+  "description": "An interactive quiz app for English speakers to learn Italian vocabulary. It provides multiple-choice questions, immediate feedback, and audio pronunciation for the correct answers using Gemini.",
+  "requestFramePermissions": []
+}
